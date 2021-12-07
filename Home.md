@@ -24,3 +24,4 @@ Returns the number of events
 Add a new event
 ### PUT /api/events/`eventId`
 Update an existing event with `eventId`
+Returns a boolean `done` which states if the update took place or not
