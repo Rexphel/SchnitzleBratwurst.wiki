@@ -1,0 +1,22 @@
+# API Calls
+
+## Body / event structure
+    {
+        "_id": "MongoDB ObjectId",
+        "title": "MyTitle",
+        "message": "Event description",
+        "date": "HH:MM-DD.MM.YYYY",
+        "duration": "HH:MM"
+    }
+
+## HTTP Methods
+### GET /api/events
+Returns all events
+### GET /api/events/`eventId`
+Returns infos of the event with ´eventId´
+### GET /api/eventcount
+Returns the number of events
+### POST /api/events
+Add a new event
+### PUT /api/events
+Update an existing event
