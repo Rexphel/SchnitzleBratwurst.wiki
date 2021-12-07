@@ -9,6 +9,10 @@
         "duration": "HH:MM"
     }
 
+## Error structure
+    {"error": "ErrorMessage", errorCode: 000}
+Note, that the errorCode is optional and is only rarly transmitted
+
 ## HTTP Methods
 ### GET /api/events
 Returns all events
