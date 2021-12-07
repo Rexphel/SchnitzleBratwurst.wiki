@@ -20,6 +20,9 @@ Returns all events
 Returns infos of the event with ´eventId´
 ### GET /api/eventcount
 Returns the number of events
+### GET /api/version
+Returns a json object with the versions except ReactJS  
+_Only used internally but nice to have_
 ### POST /api/events
 Add a new event
 ### PUT /api/events/`eventId`
