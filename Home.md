@@ -22,5 +22,5 @@ Returns infos of the event with ´eventId´
 Returns the number of events
 ### POST /api/events
 Add a new event
-### PUT /api/events
-Update an existing event
+### PUT /api/events/`eventId`
+Update an existing event with `eventId`
