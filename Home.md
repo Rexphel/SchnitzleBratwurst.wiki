@@ -21,12 +21,14 @@ Returns infos of the event with ´eventId´
 ### GET /api/eventcount
 Returns the number of events
 ### GET /api/version
-Returns a json object with the versions except ReactJS  
-	{
-		express: "v1.1.1",
-		mongo: "v2.2.2",
-		node: "v3.3.3"
-	}
+Returns a json object with the versions except ReactJS
+
+    {    
+        express: "v1.1.1",
+        mongo: "v2.2.2",
+        node: "v3.3.3"
+    }
+
 _Only used internally but nice to have_
 ### POST /api/events
 Add a new event
