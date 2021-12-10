@@ -1,18 +1,18 @@
 ## Overview
-Sometimes it is needed to rerender the main Window with all it's contents (eg. wenn display a new modal etc.)
+Sometimes a reRender of the main Window with all it's contents (eg. wenn display a new modal etc.) is needed.
 Here, the reFRenderFunction helps.
 
 ## Method
-      reRender(value ,shouldfetch, fetch_type)
+      reRender(value , shouldfetch, fetch_type)
 
 
 ##Attributes
 
-### _Value_ Attribute (String)
-should always be     _this.state_
+### `_Value_` Attribute (String)
+should always be `_this.state_`
 
-### _shouldFetch_ Attribute (Bool)
+### `_shouldFetch_` Attribute (Bool)
 if true, API is efetched before reRendering Page
 
-### _fetch_type_ Attribute (String)
+### `_fetch_type_` Attribute (String)
 Currently, not in use
