@@ -38,3 +38,4 @@ Returns a boolean `done` which states if the update took place or not
 ### DELETE /api/events/`eventId`
 Delete an existing event with `eventId`  
 Returns a boolean `done` which states if the deletion took place or not
+
