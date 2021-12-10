@@ -8,11 +8,11 @@ Here, the reFRenderFunction helps.
 
 ##Attributes
 
-### `_Value_` Attribute (String)
+### `Value` Attribute (String)
 should always be `_this.state_`
 
-### `_shouldFetch_` Attribute (Bool)
+### `shouldFetch` Attribute (Bool)
 if true, API is efetched before reRendering Page
 
-### `_fetch_type_` Attribute (String)
-Currently, not in use
+### `fetch_type` Attribute (String)
+Currently not in use
