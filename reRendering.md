@@ -3,15 +3,13 @@ Sometimes it is needed to rerender the main Window with all it's contents (eg. w
 Here, the reFRenderFunction helps.
 
 ## Method
-
-    {
       reRender(value ,shouldfetch, fetch_type)
-    }
+
 
 ##Attributes
 
 ### _Value_ Attribute (String)
-should always be _this.state_
+should always be     _this.state_
 
 ### _shouldFetch_ Attribute (Bool)
 if true, API is efetched before reRendering Page
