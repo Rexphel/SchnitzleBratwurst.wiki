@@ -31,7 +31,7 @@ Returns a json object with the versions except ReactJS
 
 _Only used internally but nice to have_
 ### POST /api/events
-Add a new event
+Add a new event. Returns an `id` of the created object.
 ### PUT /api/events/`eventId`
 Update an existing event with `eventId`
 Returns a boolean `done` which states if the update took place or not
